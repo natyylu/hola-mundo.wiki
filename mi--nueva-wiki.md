@@ -1,2 +1,2 @@
 este es un nuevo proyecto de código abierto
-https://github.com/natyylu/hola-mundo
+[[ver repositorio]]https://github.com/natyylu/hola-mundo
