@@ -6,4 +6,4 @@
 
 # documentación de uso:
  1. Puedes clorar el repositorio mara realizar modificaciones
- 1.  Puedes crear una copia del repositorio para su libre uso.
+ 1. Puedes crear una copia del repositorio para su libre uso.
