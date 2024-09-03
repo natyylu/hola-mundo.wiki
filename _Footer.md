@@ -1,1 +1,1 @@
-# ## __********___Creado por Natalia Lucero (natyylu) || DERECHOS RESERVADOS_
+__Creado por Natalia Lucero (natyylu) || DERECHOS RESERVADOS_
