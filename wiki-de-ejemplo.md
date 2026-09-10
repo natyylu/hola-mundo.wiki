@@ -4,5 +4,5 @@
 * [ejercicios.md](https://github.com/natyylu/hola-mundo/blob/main/ejercicio.md)
 * [practica.txt](https://github.com/natyylu/hola-mundo/blob/main/practica.txt)
 # documentación de uso:
- 1. Puedes clorar el repositorio mara realizar modificaciones
+ 1. Puedes clorar el repositorio para realizar modificaciones
  1. Puedes crear una copia del repositorio para su libre uso.
